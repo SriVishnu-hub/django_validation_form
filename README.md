@@ -1,4 +1,4 @@
-# Login-form-with-dynamic-validation
+
 # Django Validation Form
 
 A simple Django project with form validation and MySQL database integration.  
