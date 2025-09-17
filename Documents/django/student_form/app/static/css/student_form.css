@@ -1,0 +1,40 @@
+body{
+    margin: 0;
+}
+#body{
+    background-image: url("../img/bg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100vh;
+}
+#FORM{
+   position: absolute;
+    margin-left: 670PX;
+    height: 100vh;
+    width: 100vh;
+}
+fieldset{
+    height: 590px;
+}
+legend{
+    font-size: xx-large;
+ 
+}
+label{
+    font-size: 25px;
+    line-height: 50PX;
+}
+input{
+    border: 2px solid rgb(113, 228, 243);
+    width: 100vh;
+    height: 30PX;
+    
+
+}
+
+#GEN{
+    width: 30PX;
+    height: 20PX;
+}
+
